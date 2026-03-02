@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica', Arial, sans-serif;
+    color: #21243D;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.navbar {
+    padding: 20px 50px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    margin-left: 30px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 60px;
+    padding-bottom: 80px;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    background-color: #33C9FF;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    font-size: 16px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.profile-border {
+    width: 220px;
+    height: 220px;
+    border: 8px solid #FF5A31;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-border img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.recent-posts-bg {
+    background-color: #EDF7FA;
+    padding: 40px 0;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.view-all {
+    color: #00A8CC;
+    text-decoration: none;
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.post-card {
+    background: white;
+    padding: 25px;
+    border-radius: 4px;
+}
+
+.post-meta {
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.post-meta span {
+    margin: 0 10px;
+    color: #ccc;
+}
+
+.featured-works {
+    padding: 40px 0;
+}
+
+.work-item {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #E0E0E0;
+    padding-bottom: 40px;
+}
+
+.work-img {
+    width: 250px;
+    height: 160px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.purple-bg {
+    background: #5A32A3;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.year-badge {
+    background-color: #142850;
+    color: white;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.tag {
+    color: #8695A4;
+    margin-left: 15px;
+}
+
+.work-details h2 {
+    margin-bottom: 15px;
+}
+
+.work-meta {
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.socials {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.socials i {
+    margin: 0 10px;
+    cursor: pointer;
+}
